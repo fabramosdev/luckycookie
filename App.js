@@ -1,23 +1,30 @@
 import React, { useState } from 'react';
 import { StatusBar, StyleSheet, useColorScheme, View, Image, Text, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { fortunes } from './src/fortunePhrases'
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
   const [cookieImg, setCookieImg] = useState(require('./src/images/biscoito.png'))
+  const [phrase, setPhrase] = useState('')
+
+  function brakeCookie() {
+    const randomPhrase = Math.floor(Math.random() * fortunes.length);
+    // console.log(randomPhrase)
+    setPhrase(String(fortunes[randomPhrase]))
+  }
 
   return (
     <SafeAreaView style={styles.container}>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <Image 
-        // source={cookieImg}
         source={cookieImg}
         style={styles.cookie}
         />
       
-        <Text style={styles.phrase}>"Esta é minha primeira frase do biscoito"</Text>
+        <Text style={styles.phrase}>{phrase.length === 0 ? '' : `"${phrase}"`}</Text>
 
-        <TouchableOpacity style={styles.btn}>
+        <TouchableOpacity style={styles.btn} onPress={brakeCookie}>
           <View style={styles.btnArea}>
             <Text style={styles.btnText}>Quebrar biscoito</Text>
           </View>

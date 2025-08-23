@@ -96,4 +96,5 @@ To learn more about React Native, take a look at the following resources:
 ## Autor
 
 - [@fabramosdev](https://www.github.com/fabramosdev)
+- [@sujeitoprogramador](https://github.com/sujeitoprogramador) - Idéia original
 

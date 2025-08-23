@@ -10,8 +10,18 @@ function App() {
 
   function brakeCookie() {
     const randomPhrase = Math.floor(Math.random() * fortunes.length);
-    // console.log(randomPhrase)
     setPhrase(String(fortunes[randomPhrase]))
+    setCookieImg(require('./src/images/biscoitoAberto.png'))
+
+    setTimeout(() => {
+      setPhrase('')
+      setCookieImg(require('./src/images/biscoito.png'))
+    }, 5000);
+  }
+
+  function resetCookie() {
+    setPhrase('')
+    setCookieImg(require('./src/images/biscoito.png'))
   }
 
   return (
@@ -30,7 +40,10 @@ function App() {
           </View>
         </TouchableOpacity>
 
-        <TouchableOpacity style={[styles.btn, { marginTop: 15, borderColor: '#121212' }]}>
+        <TouchableOpacity 
+          style={[styles.btn, { marginTop: 15, borderColor: '#121212' }]}
+          onPress={resetCookie}
+        >
           <View style={styles.btnArea}>
             <Text style={[styles.btnText, { color: '#121212' }]}>Reiniciar biscoito</Text>
           </View>

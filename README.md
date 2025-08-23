@@ -1,7 +1,7 @@
 
 # LuckyCookie - Biscoito da Sorte
 
-![Biscoito da sorte](.github/1.png "Imagem 1")
+![Biscoito da sorte](.github/luckycookie.gif "Gif do Aplicativo")
 
 Desenvolvido em [**React Native**](https://reactnative.dev) usando [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 

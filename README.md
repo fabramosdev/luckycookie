@@ -2,22 +2,22 @@
 # LuckyCookie - Biscoito da Sorte
 
 <div style={'justify-content: space-between;'}>
-  <img src=".github/1.png" alt="LuckyCookie" width="200"/>
-  <img src=".github/luckycookie.gif" alt="LuckyCookie" width="200"/>
-  <img src=".github/2.png" alt="LuckyCookie" width="200"/>
+  <img src=".github/1.png" alt="LuckyCookie" width="250"/>
+  <img src=".github/luckycookie.gif" alt="LuckyCookie" width="250"/>
+  <img src=".github/2.png" alt="LuckyCookie" width="250"/>
 </div>
 
 Desenvolvido em [**React Native**](https://reactnative.dev) usando [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Iniciando / Getting Started
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+> **Observação**: Verifique a [configuração de ambiente](https://reactnative.dev/docs/set-up-your-environment) do seu setup antes de iniciar.
 
-## Step 1: Start Metro
+## Passo 1: Start Metro
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+Primeiro inicie o **Metro**, ferramente de bundle javascript para o React Native
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+Para iniciar o Metro Server, siga o comando abaixo:
 
 ```sh
 # Using npm
@@ -27,82 +27,73 @@ npm start
 yarn start
 ```
 
-## Step 2: Build and run your app
+## Passo 2: Buildar e rodar o app
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+Com o Metro em execução, abra uma nova janela/painel de terminal na raiz do seu projeto React Native e use um dos seguintes comandos para compilar e executar seu aplicativo Android ou iOS:
 
 ### Android
 
 ```sh
-# Using npm
+# Usando npm
 npm run android
 
-# OR using Yarn
+# OU usando Yarn
 yarn android
 ```
 
 ### iOS
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+Para iOS, lembre-se de instalar as dependências do CocoaPods (isso só precisa ser executado no primeiro clone ou após atualizar as dependências nativas).
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+Ao criar um novo projeto pela primeira vez, execute o Ruby Bundle para instalar o CocoaPods:
 
 ```sh
 bundle install
 ```
 
-Then, and every time you update your native dependencies, run:
+Então, e sempre que você atualizar suas dependências nativas, execute:
 
 ```sh
 bundle exec pod install
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+Maiores informações visite [o guia Cocoapods](https://guides.cocoapods.org/using/getting-started.html).
 
 ```sh
-# Using npm
+# Usando npm
 npm run ios
 
-# OR using Yarn
+# OU usando Yarn
 yarn ios
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+Se tudo estiver configurado corretamente, você verá seu novo aplicativo em execução no emulador do Android, no simulador do iOS ou no seu dispositivo conectado.
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+Esta é uma maneira de executar seu aplicativo — você também pode compilá-lo diretamente do Android Studio ou do Xcode.
 
-## Step 3: Modify your app
+## Reload no App
 
-Now that you have successfully run the app, let's make changes!
+Quando você quiser forçar uma recarga, por exemplo, para redefinir o estado do seu aplicativo, você pode executar uma recarga completa:
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+- **Android**: Pressione a tecla <kbd>R</kbd> duas vezes OU selecione **"Reload"** no **Dev Menu**, acessando via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
+- **iOS**: Pressione <kbd>R</kbd> no Simulator iOS.
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+## Parabéns! :tada:
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+O LuckyCookie está no ar
 
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
+# Saiba mais
 
 To learn more about React Native, take a look at the following resources:
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+- [React Native - Site Oficial](https://reactnative.dev) - aprenda mais sobre React Native.
+- [Iniciando](https://reactnative.dev/docs/environment-setup) - um **overview** do setup para React Native e como configurá-lo.
+- [Aprenda o básico](https://reactnative.dev/docs/getting-started) - Um **tour guiado** pelo React Native **basics**.
+- [Blog](https://reactnative.dev/blog) - Leia as últimas da stack em nosso **Blog**.
+- [`@facebook/react-native`](https://github.com/facebook/react-native) - Open Source GitHub **repositorio** para o React Native.
 
+
+## Autor
+
+- [@fabramosdev](https://www.github.com/fabramosdev)
 

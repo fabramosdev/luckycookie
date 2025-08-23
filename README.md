@@ -1,9 +1,11 @@
 
 # LuckyCookie - Biscoito da Sorte
 
-<img src=".github/luckycookie.gif" alt="LuckyCookie" width="200"/>
-<img src=".github/luckycookie.gif" alt="LuckyCookie" width="200"/>
-<img src=".github/luckycookie.gif" alt="LuckyCookie" width="200"/>
+<div style={'text-align: center;'}>
+  <img src=".github/luckycookie.gif" alt="LuckyCookie" width="200"/>
+  <img src=".github/luckycookie.gif" alt="LuckyCookie" width="200"/>
+  <img src=".github/luckycookie.gif" alt="LuckyCookie" width="200"/>
+</div>
 
 Desenvolvido em [**React Native**](https://reactnative.dev) usando [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
